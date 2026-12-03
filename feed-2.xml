@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>하이클린 | 광주 에어컨 분해청소 · 매트리스·쇼파·카페트 청소</title>
+    <link>https://no1wolf-svg.github.io/hi-clean/</link>
+    <atom:link href="https://no1wolf-svg.github.io/hi-clean/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>광주광역시 서구 매월동 사업장. 광주 전역과 전남권(나주·함평·영광·무안) 출장. 에어컨 분해청소, 실외기 청소, 매트리스·쇼파 케어, 카페트·바닥·파티션 청소 안내. 전화 010-9551-7272, 08:00~18:00 연중무휴.</description>
+    <language>ko</language>
+    <lastBuildDate>Thu, 03 Dec 2026 21:18:32 +0900</lastBuildDate>
+
+    <item>
+      <title>에어컨 분해청소 기종별 단가 안내 (벽걸이 80,000원~360 천장형 150,000원)</title>
+      <link>https://no1wolf-svg.github.io/hi-clean/#price</link>
+      <guid isPermaLink="false">https://no1wolf-svg.github.io/hi-clean/#price</guid>
+      <pubDate>Thu, 03 Dec 2026 21:15:00 +0900</pubDate>
+      <description>1대 기준 단가: 벽걸이형 80,000원, 시스템 천장형 1·2way 100,000원, 4way 120,000원, 스탠드형 일반 120,000원·신형 150,000원, 시스템 360 원형 150,000원, 실외기 대당 50,000원. 현금가이며 카드·현금영수증 가능, 세금계산서 발행 시 부가세 별도.</description>
+    </item>
+
+    <item>
+      <title>전남 함평 펜션 에어컨 6대 내부세척 작업 사례</title>
+      <link>https://no1wolf-svg.github.io/hi-clean/#works</link>
+      <guid isPermaLink="false">https://no1wolf-svg.github.io/hi-clean/#works</guid>
+      <pubDate>Thu, 03 Dec 2026 21:10:00 +0900</pubDate>
+      <description>함평 펜션에서 스탠드형 3대와 벽걸이형 3대, 총 6대를 분해청소했습니다. 가정집·펜션은 연 1회, 매장·카페는 연 1~2회 청소를 권장합니다.</description>
+    </item>
+
+    <item>
+      <title>매트리스·쇼파·카페트 청소도 함께 진행합니다</title>
+      <link>https://no1wolf-svg.github.io/hi-clean/#service</link>
+      <guid isPermaLink="false">https://no1wolf-svg.github.io/hi-clean/#service</guid>
+      <pubDate>Thu, 03 Dec 2026 21:00:00 +0900</pubDate>
+      <description>천 쇼파 3인용 기본 70,000원, 카페트 가정용 150,000원, 사무실 20평 미만 300,000원(20평 이상 평당 10,000원), 파티션 10개 미만 150,000원. 고온 스팀 살균과 피톤치드 살포 후 자연 건조합니다.</description>
+    </item>
+
+  </channel>
+</rss>

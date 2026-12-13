@@ -474,6 +474,12 @@
 
   /* ── 작업 사례 ── */
   .works{ display: grid; gap: 10px; }
+  .photos{ display:grid; gap:12px; margin-top:22px; }
+  .photos figure{ margin:0; background:#fff; border-radius:14px; overflow:hidden; border:1px solid #e8ecf1; }
+  .photos img{ display:block; width:100%; height:auto; aspect-ratio:4/3; object-fit:cover; }
+  .photos figcaption{ padding:10px 12px; font-size:14px; line-height:1.55; color:#4a5565; }
+  .photos figcaption b{ display:block; color:#1b2330; }
+  @media (min-width:720px){ .photos{ grid-template-columns:repeat(3,1fr); } }
   .work{
     background: var(--bg-elev); border: 1px solid var(--line); border-radius: 14px;
     padding: 14px 16px; display: flex; gap: 12px; align-items: flex-start;
@@ -901,6 +907,22 @@
           <span class="tag">기타</span>
           <div><b>무안의 시골교회</b><span>지역 출장 작업</span></div>
         </div>
+      </div>
+      <h3 style="margin:28px 0 4px">최근 작업 사진 · 2026년 12월 10일 광주 우산동 매장</h3>
+      <p class="sec-desc" style="margin:0">LG 천장형 에어컨(4방향) 분해청소 현장에서 직접 찍은 사진입니다.</p>
+      <div class="photos">
+        <figure>
+          <img src="img/2026-12-10-woosan-ceiling-parts.jpg" width="1000" height="750" loading="lazy" decoding="async" alt="광주 우산동 매장 LG 천장형 에어컨에서 분해해 꺼낸 판넬, 드레인판, 송풍팬">
+          <figcaption><b>① 분해</b>천장에서 내린 판넬·드레인판과 송풍팬. 안쪽까지 세척하려면 이 부품들을 모두 떼어 냅니다.</figcaption>
+        </figure>
+        <figure>
+          <img src="img/2026-12-10-woosan-ceiling-wash.jpg" width="1000" height="750" loading="lazy" decoding="async" alt="광주 우산동 매장 천장형 에어컨의 흡입 그릴, 필터, 판넬, 송풍팬을 분해해 세척한 부품들">
+          <figcaption><b>② 부품 세척</b>흡입 그릴과 필터, 판넬, 송풍팬을 하나씩 따로 세척합니다.</figcaption>
+        </figure>
+        <figure>
+          <img src="img/2026-12-10-woosan-ceiling-done.jpg" width="1000" height="750" loading="lazy" decoding="async" alt="세척 후 다시 조립해 천장에 설치한 LG 휘센 천장형 에어컨">
+          <figcaption><b>③ 조립 완료</b>세척한 부품을 역순으로 조립하고 작동을 확인했습니다.</figcaption>
+        </figure>
       </div>
     </div>
   </section>
